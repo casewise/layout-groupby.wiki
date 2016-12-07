@@ -1,8 +1,3 @@
-| **Name** | **GroupBy** | **Version** | 1.0 |
-| --- | --- | --- | --- |
-| **Updated by** | Luting Hong |
-
-
 
 # Description
 « Layout – Group By » aims to group a list of item and then display them by property or by alphabet.
